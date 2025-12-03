@@ -1,0 +1,61 @@
+=== Simulación Serial de Autómata Celular de Tráfico ===
+Longitud de carretera: 10000
+Número de coches: 2974
+Densidad: 0.30
+Iteraciones: 50
+
+Iteración 0: Velocidad = 0.6980, checksum=14939908
+Iteración 1: Velocidad = 0.8490, checksum=14932433
+Iteración 2: Velocidad = 0.9126, checksum=14935147
+Iteración 3: Velocidad = 0.9368, checksum=14937933
+Iteración 4: Velocidad = 0.9576, checksum=14930781
+Iteración 5: Velocidad = 0.9707, checksum=14933668
+Iteración 6: Velocidad = 0.9785, checksum=14936578
+Iteración 7: Velocidad = 0.9845, checksum=14939506
+Iteración 8: Velocidad = 0.9879, checksum=14942444
+Iteración 9: Velocidad = 0.9919, checksum=14945394
+Iteración 10: Velocidad = 0.9956, checksum=14938355
+Iteración 11: Velocidad = 0.9973, checksum=14941321
+Iteración 12: Velocidad = 0.9990, checksum=14944292
+Iteración 13: Velocidad = 0.9990, checksum=14947263
+Iteración 14: Velocidad = 0.9997, checksum=14940236
+Iteración 15: Velocidad = 0.9997, checksum=14943209
+Iteración 16: Velocidad = 1.0000, checksum=14946183
+Iteración 17: Velocidad = 1.0000, checksum=14949157
+Iteración 18: Velocidad = 1.0000, checksum=14952131
+Iteración 19: Velocidad = 1.0000, checksum=14955105
+Iteración 20: Velocidad = 1.0000, checksum=14948079
+Iteración 21: Velocidad = 1.0000, checksum=14951053
+Iteración 22: Velocidad = 1.0000, checksum=14954027
+Iteración 23: Velocidad = 1.0000, checksum=14957001
+Iteración 24: Velocidad = 1.0000, checksum=14959975
+Iteración 25: Velocidad = 1.0000, checksum=14962949
+Iteración 26: Velocidad = 1.0000, checksum=14965923
+Iteración 27: Velocidad = 1.0000, checksum=14968897
+Iteración 28: Velocidad = 1.0000, checksum=14971871
+Iteración 29: Velocidad = 1.0000, checksum=14974845
+Iteración 30: Velocidad = 1.0000, checksum=14977819
+Iteración 31: Velocidad = 1.0000, checksum=14980793
+Iteración 32: Velocidad = 1.0000, checksum=14973767
+Iteración 33: Velocidad = 1.0000, checksum=14976741
+Iteración 34: Velocidad = 1.0000, checksum=14979715
+Iteración 35: Velocidad = 1.0000, checksum=14982689
+Iteración 36: Velocidad = 1.0000, checksum=14975663
+Iteración 37: Velocidad = 1.0000, checksum=14978637
+Iteración 38: Velocidad = 1.0000, checksum=14981611
+Iteración 39: Velocidad = 1.0000, checksum=14984585
+Iteración 40: Velocidad = 1.0000, checksum=14987559
+Iteración 41: Velocidad = 1.0000, checksum=14990533
+Iteración 42: Velocidad = 1.0000, checksum=14993507
+Iteración 43: Velocidad = 1.0000, checksum=14996481
+Iteración 44: Velocidad = 1.0000, checksum=14999455
+Iteración 45: Velocidad = 1.0000, checksum=15002429
+Iteración 46: Velocidad = 1.0000, checksum=15005403
+Iteración 47: Velocidad = 1.0000, checksum=15008377
+Iteración 48: Velocidad = 1.0000, checksum=15011351
+Iteración 49: Velocidad = 1.0000, checksum=15014325
+
+=== Resultados ===
+Velocidad promedio: 0.9852
+Tiempo de ejecución: 3 ms
+Tiempo por iteración: 0.0600 ms

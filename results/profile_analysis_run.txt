@@ -1,0 +1,81 @@
+==========================================
+  Análisis de Profiling
+==========================================
+
+Compilando versiones con profiling...
+g++ -std=c++11 -O3 -Wall -Wextra -pg -fno-omit-frame-pointer -o cellular_automaton_serial_profile cellular_automaton_serial.cpp
+cellular_automaton_serial.cpp: In constructor ‘TrafficCellularAutomaton::TrafficCellularAutomaton(int, double, int)’:
+cellular_automaton_serial.cpp:49:24: warning: ignoring return value of ‘int system(const char*)’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+   49 |             std::system(mkdir_cmd.c_str());
+      |             ~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~
+mpic++ -std=c++11 -O3 -Wall -Wextra -pg -fno-omit-frame-pointer -o cellular_automaton_mpi_profile cellular_automaton_mpi.cpp
+In file included from /usr/lib/x86_64-linux-gnu/openmpi/include/openmpi/ompi/mpi/cxx/mpicxx.h:277,
+                 from /usr/lib/x86_64-linux-gnu/openmpi/include/mpi.h:2911,
+                 from cellular_automaton_mpi.cpp:6:
+/usr/lib/x86_64-linux-gnu/openmpi/include/openmpi/ompi/mpi/cxx/op_inln.h: In member function ‘virtual void MPI::Op::Init(void (*)(const void*, void*, int, const MPI::Datatype&), bool)’:
+/usr/lib/x86_64-linux-gnu/openmpi/include/openmpi/ompi/mpi/cxx/op_inln.h:121:25: warning: cast between incompatible function types from ‘void (*)(void*, void*, int*, ompi_datatype_t**, void (*)(void*, void*, int*, ompi_datatype_t**))’ to ‘void (*)(void*, void*, int*, ompi_datatype_t**)’ [-Wcast-function-type]
+  121 |     (void)MPI_Op_create((MPI_User_function*) ompi_mpi_cxx_op_intercept,
+      |                         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/usr/lib/x86_64-linux-gnu/openmpi/include/openmpi/ompi/mpi/cxx/op_inln.h:123:38: warning: cast between incompatible function types from ‘void (*)(const void*, void*, int, const MPI::Datatype&)’ to ‘void (*)(void*, void*, int*, ompi_datatype_t**)’ [-Wcast-function-type]
+  123 |     ompi_op_set_cxx_callback(mpi_op, (MPI_User_function*) func);
+      |                                      ^~~~~~~~~~~~~~~~~~~~~~~~~
+cellular_automaton_mpi.cpp: In constructor ‘TrafficCellularAutomatonMPI::TrafficCellularAutomatonMPI(int, double, int, int, int)’:
+cellular_automaton_mpi.cpp:87:24: warning: ignoring return value of ‘int system(const char*)’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+   87 |             std::system(mkdir_cmd.c_str());
+      |             ~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~
+
+=== Ejecutando profiling Serial ===
+=== Simulación Serial de Autómata Celular de Tráfico ===
+Longitud de carretera: 10000
+Número de coches: 3061
+Densidad: 0.31
+Iteraciones: 1000
+
+
+=== Resultados ===
+Velocidad promedio: 0.9993
+Tiempo de ejecución: 39 ms
+Tiempo por iteración: 0.0390 ms
+Resultado guardado en: profiling_results/gprof_serial.txt
+
+=== Ejecutando profiling MPI (4 procesos) ===
+=== Simulación Paralela de Autómata Celular de Tráfico ===
+Longitud de carretera: 10000
+Número de procesos: 4
+Número de coches: 2985
+Densidad: 0.30
+Iteraciones: 1000
+
+
+=== Resultados ===
+Velocidad promedio: 0.9992
+Tiempo de ejecución: 15.07 ms
+Tiempo por iteración: 0.0151 ms
+Resultado guardado en: profiling_results/gprof_mpi.txt
+
+=== Análisis con perf (si está disponible) ===
+Ejecutando perf stat (serial)...
+WARNING: perf not found for kernel 6.14.0-36
+
+  You may need to install the following packages for this specific kernel:
+    linux-tools-6.14.0-36-generic
+    linux-cloud-tools-6.14.0-36-generic
+
+  You may also want to install one of the following packages to keep up to date:
+    linux-tools-generic
+    linux-cloud-tools-generic
+Ejecutando perf stat (MPI 4 procesos)...
+WARNING: perf not found for kernel 6.14.0-36
+
+  You may need to install the following packages for this specific kernel:
+    linux-tools-6.14.0-36-generic
+    linux-cloud-tools-6.14.0-36-generic
+
+  You may also want to install one of the following packages to keep up to date:
+    linux-tools-generic
+    linux-cloud-tools-generic
+Resultados guardados en: profiling_results/perf_*.txt
+
+==========================================
+  Profiling completado
+==========================================

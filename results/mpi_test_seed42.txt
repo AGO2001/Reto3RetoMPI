@@ -1,0 +1,30 @@
+=== Simulación Paralela de Autómata Celular de Tráfico ===
+Longitud de carretera: 100
+Número de procesos: 4
+Número de coches: 38
+Densidad: 0.38
+Iteraciones: 50
+
+Iteración 0: Velocidad = 0.6316, checksum=1774
+Iteración 1: Velocidad = 0.7368, checksum=1803
+Iteración 2: Velocidad = 0.8158, checksum=1735
+Iteración 3: Velocidad = 0.8421, checksum=1769
+Iteración 4: Velocidad = 0.8684, checksum=1703
+Iteración 5: Velocidad = 0.8684, checksum=1737
+Iteración 6: Velocidad = 0.8684, checksum=1672
+Iteración 7: Velocidad = 0.8947, checksum=1707
+Iteración 8: Velocidad = 0.8684, checksum=1743
+Iteración 9: Velocidad = 0.9474, checksum=1679
+Iteración 10: Velocidad = 0.9211, checksum=1715
+Iteración 15: Velocidad = 0.9474, checksum=1799
+Iteración 20: Velocidad = 0.9474, checksum=1889
+Iteración 25: Velocidad = 1.0000, checksum=2079
+Iteración 30: Velocidad = 0.9474, checksum=1969
+Iteración 35: Velocidad = 0.9737, checksum=1959
+Iteración 40: Velocidad = 0.9737, checksum=1949
+Iteración 45: Velocidad = 0.9474, checksum=1939
+
+=== Resultados ===
+Velocidad promedio: 0.9305
+Tiempo de ejecución: 0.37 ms
+Tiempo por iteración: 0.0075 ms

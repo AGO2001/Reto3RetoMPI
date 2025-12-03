@@ -1,0 +1,9 @@
+Verificación serial vs MPI (seed=42, iterations=50, with -c)
+CSV: results/performance_20251130_091728.txt
+
+Verificando N=100000 density=0.3 procs=2...
+  running serial (N=100000 density=0.3) with -c...
+  running mpi (P=2) with -c...
+  MATCH - avg_velocity_serial=0.9852 avg_velocity_mpi=0.9852 time_serial_ms=23 time_mpi_ms=19.66
+
+Done: results/verification_report_with_checksums.txt

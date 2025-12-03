@@ -1,0 +1,117 @@
+==========================================
+  Pruebas de Rendimiento - Autómata Celular
+==========================================
+
+Iniciando pruebas...
+Parámetros:
+  Iteraciones: 1000
+  Ejecuciones por prueba: 3
+  Resultados: results/performance_20251129_205734.txt
+
+=== Pruebas variando longitud de carretera ===
+Probando N=1000...
+  Serial (N=1000, density=0.3): \033[0;32m2.33 ms\033[0m
+  MPI P=2 (N=1000, density=0.3): \033[0;32m3.04 ms\033[0m
+  MPI P=4 (N=1000, density=0.3): \033[0;32m3.86 ms\033[0m
+  MPI P=8 (N=1000, density=0.3): (standard_in) 2: syntax error
+(standard_in) 1: syntax error
+(standard_in) 1: syntax error
+(standard_in) 1: syntax error
+\033[0;32m ms\033[0m
+
+Probando N=5000...
+  Serial (N=5000, density=0.3): \033[0;32m18.66 ms\033[0m
+  MPI P=2 (N=5000, density=0.3): \033[0;32m15.03 ms\033[0m
+  MPI P=4 (N=5000, density=0.3): \033[0;32m12.22 ms\033[0m
+  MPI P=8 (N=5000, density=0.3): (standard_in) 2: syntax error
+(standard_in) 1: syntax error
+(standard_in) 1: syntax error
+(standard_in) 1: syntax error
+\033[0;32m ms\033[0m
+
+Probando N=10000...
+  Serial (N=10000, density=0.3): \033[0;32m41.33 ms\033[0m
+  MPI P=2 (N=10000, density=0.3): \033[0;32m35.58 ms\033[0m
+  MPI P=4 (N=10000, density=0.3): \033[0;32m23.06 ms\033[0m
+  MPI P=8 (N=10000, density=0.3): (standard_in) 2: syntax error
+(standard_in) 1: syntax error
+(standard_in) 1: syntax error
+(standard_in) 1: syntax error
+\033[0;32m ms\033[0m
+
+Probando N=50000...
+  Serial (N=50000, density=0.3): \033[0;32m202.00 ms\033[0m
+  MPI P=2 (N=50000, density=0.3): \033[0;32m188.34 ms\033[0m
+  MPI P=4 (N=50000, density=0.3): \033[0;32m132.08 ms\033[0m
+  MPI P=8 (N=50000, density=0.3): (standard_in) 2: syntax error
+(standard_in) 1: syntax error
+(standard_in) 1: syntax error
+(standard_in) 1: syntax error
+\033[0;32m ms\033[0m
+
+Probando N=100000...
+  Serial (N=100000, density=0.3): \033[0;32m462.66 ms\033[0m
+  MPI P=2 (N=100000, density=0.3): \033[0;32m394.49 ms\033[0m
+  MPI P=4 (N=100000, density=0.3): \033[0;32m249.45 ms\033[0m
+  MPI P=8 (N=100000, density=0.3): (standard_in) 2: syntax error
+(standard_in) 1: syntax error
+(standard_in) 1: syntax error
+(standard_in) 1: syntax error
+\033[0;32m ms\033[0m
+
+=== Pruebas variando densidad ===
+Probando density=0.1...
+  Serial (N=10000, density=0.1): \033[0;32m33.00 ms\033[0m
+  MPI P=2 (N=10000, density=0.1): \033[0;32m23.35 ms\033[0m
+  MPI P=4 (N=10000, density=0.1): \033[0;32m17.77 ms\033[0m
+  MPI P=8 (N=10000, density=0.1): (standard_in) 2: syntax error
+(standard_in) 1: syntax error
+(standard_in) 1: syntax error
+(standard_in) 1: syntax error
+\033[0;32m ms\033[0m
+
+Probando density=0.3...
+  Serial (N=10000, density=0.3): \033[0;32m39.00 ms\033[0m
+  MPI P=2 (N=10000, density=0.3): \033[0;32m34.39 ms\033[0m
+  MPI P=4 (N=10000, density=0.3): \033[0;32m22.77 ms\033[0m
+  MPI P=8 (N=10000, density=0.3): (standard_in) 2: syntax error
+(standard_in) 1: syntax error
+(standard_in) 1: syntax error
+(standard_in) 1: syntax error
+\033[0;32m ms\033[0m
+
+Probando density=0.5...
+  Serial (N=10000, density=0.5): \033[0;32m26.33 ms\033[0m
+  MPI P=2 (N=10000, density=0.5): \033[0;32m15.37 ms\033[0m
+  MPI P=4 (N=10000, density=0.5): \033[0;32m14.45 ms\033[0m
+  MPI P=8 (N=10000, density=0.5): (standard_in) 2: syntax error
+(standard_in) 1: syntax error
+(standard_in) 1: syntax error
+(standard_in) 1: syntax error
+\033[0;32m ms\033[0m
+
+Probando density=0.7...
+  Serial (N=10000, density=0.7): \033[0;32m34.66 ms\033[0m
+  MPI P=2 (N=10000, density=0.7): \033[0;32m34.94 ms\033[0m
+  MPI P=4 (N=10000, density=0.7): \033[0;32m23.02 ms\033[0m
+  MPI P=8 (N=10000, density=0.7): (standard_in) 2: syntax error
+(standard_in) 1: syntax error
+(standard_in) 1: syntax error
+(standard_in) 1: syntax error
+\033[0;32m ms\033[0m
+
+Probando density=0.9...
+  Serial (N=10000, density=0.9): \033[0;32m22.33 ms\033[0m
+  MPI P=2 (N=10000, density=0.9): \033[0;32m21.94 ms\033[0m
+  MPI P=4 (N=10000, density=0.9): \033[0;32m18.71 ms\033[0m
+  MPI P=8 (N=10000, density=0.9): (standard_in) 2: syntax error
+(standard_in) 1: syntax error
+(standard_in) 1: syntax error
+(standard_in) 1: syntax error
+\033[0;32m ms\033[0m
+
+
+==========================================
+  Pruebas completadas
+  Resultados guardados en: results/performance_20251129_205734.txt
+==========================================

@@ -1,0 +1,107 @@
+==========================================
+  Pruebas de Rendimiento - Autómata Celular
+==========================================
+
+Iniciando pruebas...
+Parámetros:
+  Iteraciones: 1000
+  Ejecuciones por prueba: 3
+  Resultados: results/performance_20251130_085042.txt
+
+=== Pruebas variando longitud de carretera ===
+Probando N=1000...
+  Serial (N=1000, density=0.3): \033[0;32m2.66 ms\033[0m
+  MPI P=2 (N=1000, density=0.3): \033[0;32m3.15 ms\033[0m
+  MPI P=4 (N=1000, density=0.3): \033[0;32m3.81 ms\033[0m
+  MPI P=8 (N=1000, density=0.3): \n    WARNING: no se pudo extraer tiempo de ejecución en una corrida MPI P=8; guardando 0
+\n    WARNING: no se pudo extraer tiempo de ejecución en una corrida MPI P=8; guardando 0
+\n    WARNING: no se pudo extraer tiempo de ejecución en una corrida MPI P=8; guardando 0
+\033[0;32m0 ms\033[0m
+
+Probando N=5000...
+  Serial (N=5000, density=0.3): \033[0;32m19.33 ms\033[0m
+  MPI P=2 (N=5000, density=0.3): \033[0;32m15.10 ms\033[0m
+  MPI P=4 (N=5000, density=0.3): \033[0;32m10.92 ms\033[0m
+  MPI P=8 (N=5000, density=0.3): \n    WARNING: no se pudo extraer tiempo de ejecución en una corrida MPI P=8; guardando 0
+\n    WARNING: no se pudo extraer tiempo de ejecución en una corrida MPI P=8; guardando 0
+\n    WARNING: no se pudo extraer tiempo de ejecución en una corrida MPI P=8; guardando 0
+\033[0;32m0 ms\033[0m
+
+Probando N=10000...
+  Serial (N=10000, density=0.3): \033[0;32m40.00 ms\033[0m
+  MPI P=2 (N=10000, density=0.3): \033[0;32m34.87 ms\033[0m
+  MPI P=4 (N=10000, density=0.3): \033[0;32m22.60 ms\033[0m
+  MPI P=8 (N=10000, density=0.3): \n    WARNING: no se pudo extraer tiempo de ejecución en una corrida MPI P=8; guardando 0
+\n    WARNING: no se pudo extraer tiempo de ejecución en una corrida MPI P=8; guardando 0
+\n    WARNING: no se pudo extraer tiempo de ejecución en una corrida MPI P=8; guardando 0
+\033[0;32m0 ms\033[0m
+
+Probando N=50000...
+  Serial (N=50000, density=0.3): \033[0;32m205.00 ms\033[0m
+  MPI P=2 (N=50000, density=0.3): \033[0;32m186.34 ms\033[0m
+  MPI P=4 (N=50000, density=0.3): \033[0;32m127.83 ms\033[0m
+  MPI P=8 (N=50000, density=0.3): \n    WARNING: no se pudo extraer tiempo de ejecución en una corrida MPI P=8; guardando 0
+\n    WARNING: no se pudo extraer tiempo de ejecución en una corrida MPI P=8; guardando 0
+\n    WARNING: no se pudo extraer tiempo de ejecución en una corrida MPI P=8; guardando 0
+\033[0;32m0 ms\033[0m
+
+Probando N=100000...
+  Serial (N=100000, density=0.3): \033[0;32m412.00 ms\033[0m
+  MPI P=2 (N=100000, density=0.3): \033[0;32m391.23 ms\033[0m
+  MPI P=4 (N=100000, density=0.3): \033[0;32m212.35 ms\033[0m
+  MPI P=8 (N=100000, density=0.3): \n    WARNING: no se pudo extraer tiempo de ejecución en una corrida MPI P=8; guardando 0
+\n    WARNING: no se pudo extraer tiempo de ejecución en una corrida MPI P=8; guardando 0
+\n    WARNING: no se pudo extraer tiempo de ejecución en una corrida MPI P=8; guardando 0
+\033[0;32m0 ms\033[0m
+
+=== Pruebas variando densidad ===
+Probando density=0.1...
+  Serial (N=10000, density=0.1): \033[0;32m33.00 ms\033[0m
+  MPI P=2 (N=10000, density=0.1): \033[0;32m23.40 ms\033[0m
+  MPI P=4 (N=10000, density=0.1): \033[0;32m17.75 ms\033[0m
+  MPI P=8 (N=10000, density=0.1): \n    WARNING: no se pudo extraer tiempo de ejecución en una corrida MPI P=8; guardando 0
+\n    WARNING: no se pudo extraer tiempo de ejecución en una corrida MPI P=8; guardando 0
+\n    WARNING: no se pudo extraer tiempo de ejecución en una corrida MPI P=8; guardando 0
+\033[0;32m0 ms\033[0m
+
+Probando density=0.3...
+  Serial (N=10000, density=0.3): \033[0;32m40.66 ms\033[0m
+  MPI P=2 (N=10000, density=0.3): \033[0;32m34.91 ms\033[0m
+  MPI P=4 (N=10000, density=0.3): \033[0;32m22.70 ms\033[0m
+  MPI P=8 (N=10000, density=0.3): \n    WARNING: no se pudo extraer tiempo de ejecución en una corrida MPI P=8; guardando 0
+\n    WARNING: no se pudo extraer tiempo de ejecución en una corrida MPI P=8; guardando 0
+\n    WARNING: no se pudo extraer tiempo de ejecución en una corrida MPI P=8; guardando 0
+\033[0;32m0 ms\033[0m
+
+Probando density=0.5...
+  Serial (N=10000, density=0.5): \033[0;32m25.00 ms\033[0m
+  MPI P=2 (N=10000, density=0.5): \033[0;32m15.13 ms\033[0m
+  MPI P=4 (N=10000, density=0.5): \033[0;32m14.43 ms\033[0m
+  MPI P=8 (N=10000, density=0.5): \n    WARNING: no se pudo extraer tiempo de ejecución en una corrida MPI P=8; guardando 0
+\n    WARNING: no se pudo extraer tiempo de ejecución en una corrida MPI P=8; guardando 0
+\n    WARNING: no se pudo extraer tiempo de ejecución en una corrida MPI P=8; guardando 0
+\033[0;32m0 ms\033[0m
+
+Probando density=0.7...
+  Serial (N=10000, density=0.7): \033[0;32m35.33 ms\033[0m
+  MPI P=2 (N=10000, density=0.7): \033[0;32m34.28 ms\033[0m
+  MPI P=4 (N=10000, density=0.7): \033[0;32m23.20 ms\033[0m
+  MPI P=8 (N=10000, density=0.7): \n    WARNING: no se pudo extraer tiempo de ejecución en una corrida MPI P=8; guardando 0
+\n    WARNING: no se pudo extraer tiempo de ejecución en una corrida MPI P=8; guardando 0
+\n    WARNING: no se pudo extraer tiempo de ejecución en una corrida MPI P=8; guardando 0
+\033[0;32m0 ms\033[0m
+
+Probando density=0.9...
+  Serial (N=10000, density=0.9): \033[0;32m22.33 ms\033[0m
+  MPI P=2 (N=10000, density=0.9): \033[0;32m22.31 ms\033[0m
+  MPI P=4 (N=10000, density=0.9): \033[0;32m16.92 ms\033[0m
+  MPI P=8 (N=10000, density=0.9): \n    WARNING: no se pudo extraer tiempo de ejecución en una corrida MPI P=8; guardando 0
+\n    WARNING: no se pudo extraer tiempo de ejecución en una corrida MPI P=8; guardando 0
+\n    WARNING: no se pudo extraer tiempo de ejecución en una corrida MPI P=8; guardando 0
+\033[0;32m0 ms\033[0m
+
+
+==========================================
+  Pruebas completadas
+  Resultados guardados en: results/performance_20251130_085042.txt
+==========================================

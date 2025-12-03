@@ -1,0 +1,35 @@
+Estado inicial:
+░█░░░█░░█░█░░█░░░██░░█░██░░░░░░░█░░░███░░░█░█░░█░█...
+
+=== Simulación Serial de Autómata Celular de Tráfico ===
+Longitud de carretera: 100
+Número de coches: 32
+Densidad: 0.32
+Iteraciones: 50
+
+Iteración 0: Velocidad = 0.6562
+Iteración 1: Velocidad = 0.8125
+Iteración 2: Velocidad = 0.9375
+Iteración 3: Velocidad = 0.9688
+Iteración 4: Velocidad = 0.9688
+Iteración 5: Velocidad = 0.9688
+Iteración 6: Velocidad = 1.0000
+Iteración 7: Velocidad = 1.0000
+Iteración 8: Velocidad = 1.0000
+Iteración 9: Velocidad = 1.0000
+Iteración 10: Velocidad = 1.0000
+Iteración 15: Velocidad = 1.0000
+Iteración 20: Velocidad = 1.0000
+Iteración 25: Velocidad = 1.0000
+Iteración 30: Velocidad = 1.0000
+Iteración 35: Velocidad = 1.0000
+Iteración 40: Velocidad = 1.0000
+Iteración 45: Velocidad = 1.0000
+
+=== Resultados ===
+Velocidad promedio: 0.9862
+Tiempo de ejecución: 0 ms
+Tiempo por iteración: 0.0000 ms
+
+Estado final:
+░░░░░░░░░░░█░█░█░█░█░█░█░░░░░░░░█░░░░█░░░█░█░█░█░█...

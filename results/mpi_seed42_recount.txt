@@ -1,0 +1,34 @@
+[INIT DEBUG] rank=3 global_start=75 local_N=25 local_cars(report)=7 seg_count(actual)=7
+[INIT DEBUG] rank=0 global_start=0 local_N=25 local_cars(report)=10 seg_count(actual)=10
+=== Simulación Paralela de Autómata Celular de Tráfico ===
+Longitud de carretera: 100
+Número de procesos: 4
+Número de coches: 32
+Densidad: 0.32
+Iteraciones: 50
+
+Iteración 0: Velocidad = 0.6562, checksum=1547
+Iteración 1: Velocidad = 0.8125, checksum=1573
+Iteración 2: Velocidad = 0.9375, checksum=1503
+Iteración 3: Velocidad = 0.9688, checksum=1534
+Iteración 4: Velocidad = 0.9688, checksum=1465
+Iteración 5: Velocidad = 0.9688, checksum=1496
+Iteración 6: Velocidad = 1.0000, checksum=1428
+Iteración 7: Velocidad = 1.0000, checksum=1460
+Iteración 8: Velocidad = 1.0000, checksum=1392
+Iteración 9: Velocidad = 1.0000, checksum=1424
+Iteración 10: Velocidad = 1.0000, checksum=1456
+Iteración 15: Velocidad = 1.0000, checksum=1516
+Iteración 20: Velocidad = 1.0000, checksum=1576
+Iteración 25: Velocidad = 1.0000, checksum=1736
+Iteración 30: Velocidad = 1.0000, checksum=1596
+Iteración 35: Velocidad = 1.0000, checksum=1556
+Iteración 40: Velocidad = 1.0000, checksum=1516
+Iteración 45: Velocidad = 1.0000, checksum=1676
+
+=== Resultados ===
+Velocidad promedio: 0.9862
+Tiempo de ejecución: 0.22 ms
+Tiempo por iteración: 0.0045 ms
+[INIT DEBUG] rank=1 global_start=25 local_N=25 local_cars(report)=8 seg_count(actual)=8
+[INIT DEBUG] rank=2 global_start=50 local_N=25 local_cars(report)=7 seg_count(actual)=7

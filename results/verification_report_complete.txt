@@ -1,0 +1,34 @@
+Verificación serial vs MPI (seed=42, iterations=50) - complete
+CSV: results/performance_20251130_091728.txt
+
+Verificando N=100000 density=0.3 procs=2...
+  running serial (N=100000 density=0.3)...
+  running mpi (P=2)...
+  WARNING: no checksum lines found in outputs
+  --- serial head ---
+=== Simulación Serial de Autómata Celular de Tráfico ===
+Longitud de carretera: 100000
+Número de coches: 29859
+Densidad: 0.30
+Iteraciones: 50
+
+
+=== Resultados ===
+Velocidad promedio: 0.9852
+Tiempo de ejecución: 20 ms
+Tiempo por iteración: 0.4000 ms
+  --- mpi head ---
+=== Simulación Paralela de Autómata Celular de Tráfico ===
+Longitud de carretera: 100000
+Número de procesos: 2
+Número de coches: 29859
+Densidad: 0.30
+Iteraciones: 50
+
+
+=== Resultados ===
+Velocidad promedio: 0.9852
+Tiempo de ejecución: 19.47 ms
+Tiempo por iteración: 0.3895 ms
+
+Done: results/verification_report_complete.txt

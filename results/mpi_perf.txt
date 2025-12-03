@@ -1,0 +1,12 @@
+=== Simulación Paralela de Autómata Celular de Tráfico ===
+Longitud de carretera: 1000
+Número de procesos: 4
+Número de coches: 304
+Densidad: 0.30
+Iteraciones: 100
+
+
+=== Resultados ===
+Velocidad promedio: 0.9910
+Tiempo de ejecución: 0.64 ms
+Tiempo por iteración: 0.0064 ms

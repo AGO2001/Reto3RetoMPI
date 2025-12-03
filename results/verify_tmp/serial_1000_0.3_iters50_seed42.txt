@@ -1,0 +1,11 @@
+=== Simulación Serial de Autómata Celular de Tráfico ===
+Longitud de carretera: 1000
+Número de coches: 280
+Densidad: 0.28
+Iteraciones: 50
+
+
+=== Resultados ===
+Velocidad promedio: 0.9851
+Tiempo de ejecución: 0 ms
+Tiempo por iteración: 0.0000 ms

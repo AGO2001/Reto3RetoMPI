@@ -1,0 +1,1 @@
+Verificación serial vs MPI (seed=42, iterations=50) - P=8
